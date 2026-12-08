@@ -2,7 +2,7 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-08 02:15 UTC
+Last successful check · 2026-12-08 18:42 UTC
 
 **62 open listings** · Sorted by posting date, newest first.
 
@@ -10,6 +10,7 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Validus Risk Management | Macro Strategies Intern Co-op | Winter 2027 | Quant | Toronto, ON, Canada | 2026-12-08 | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
 | Proofpoint | Software Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 2026-12-07 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Winter 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-07 | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) |
 | CIBC | Payments Associate Intern - Master’s Student - Alternate Solutions Group | Summer 2027 | Product | Toronto, ON, Canada | 2026-12-04 | [Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) |
@@ -19,7 +20,6 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | Klick | Associate Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
 | NVIDIA | Deep Learning Software Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada, Canada, Remote in Canada | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
 | NVIDIA | Deep Learning Applied Research Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) |
-| OLG | Information Governance Specialist Student Intern | Winter 2027 | AI/ML/Data | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | 2026-11-30 | [Apply](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712) |
 | KPMG | AI Builder Intern/Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | Bank of Montreal | Valuation Product Controls Analyst Co-op Intern | Summer 2027 | Quant | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874) |
 | Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
