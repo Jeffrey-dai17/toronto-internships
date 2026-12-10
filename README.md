@@ -2,14 +2,16 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-10 03:17 UTC
+Last successful check · 2026-12-10 23:01 UTC
 
-**56 open listings** · Sorted by posting date, newest first.
+**59 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Royal Bank of Canada | Wealth Management Technology/Developer Intern | Summer 2027 | Software | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) |
+| Capital One | Data Analytics Engineering Intern - Summer 2027 | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-10 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) |
 | Validus Risk Management | Macro Strategies Intern Co-op | Winter 2027 | Quant | Toronto, ON, Canada | 2026-12-08 | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
 | Kepler Communications | FPGA Digital Design Engineer Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-12-08 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) |
@@ -46,6 +48,7 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | Workday | Machine Learning Engineer Intern | Winter 2027, Summer 2027 | AI/ML/Data | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-10-09 | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) |
 | Equitable Bank | Software Engineer Intern | Winter 2027 | Software | Toronto, ON, Canada | 2026-10-08 | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply) |
 | Hitachi Energy | Electrical Component Engineer Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-10-05 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Electrical-Component-Engineering-Intern--Winter-2027--16months-_R0145359) |
+| Capital One | Data Scientist Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-10-05 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
 | Stripe | Data Analyst Intern | Spring 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-10-01 | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) |
 | Marvell | Signal Integrity Intern Co-op | Fall 2027 | Hardware | Toronto, ON, Canada | 2026-09-28 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Toronto---TOR/Hardware-Validation-Intern--MS---2027-Co-Op_2603755) |
 | Marvell | Data Center Silicon Hardware Engineering Intern Co-op - BS | Summer 2027 | Hardware | Toronto, ON, Canada, Ottawa, ON, Canada | 2026-09-24 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525) |
