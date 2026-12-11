@@ -2,23 +2,31 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-10 23:01 UTC
+Last successful check · 2026-12-11 15:20 UTC
 
-**59 open listings** · Sorted by posting date, newest first.
+**67 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
 | Royal Bank of Canada | Wealth Management Technology/Developer Intern | Summer 2027 | Software | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) |
+| Royal Bank of Canada | Wealth Management Data Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759) |
+| Royal Bank of Canada | Technology & Operations Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) |
+| Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) |
+| Royal Bank of Canada | Software Developer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849) |
+| Royal Bank of Canada | Software Developer Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627) |
+| Royal Bank of Canada | Machine Learning Software Engineer Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada, Vancouver, BC, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837) |
+| Proofpoint | AI Integration Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-10 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) |
+| Mackenzie Investments | Summer Intern - Multiple Teams | Summer 2027 | AI/ML/Data | Winnipeg, MB, Canada, Toronto, ON, Canada | 2026-12-10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
+| Mackenzie Investments | Data Science Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) |
+| Mackenzie Investments | Data Engineer Intern - Pod Data Enablement | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) |
+| Hitachi | Software Analyst Intern | Winter 2027 | Hardware | Toronto, ON, Canada | 2026-12-10 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-10 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) |
 | Validus Risk Management | Macro Strategies Intern Co-op | Winter 2027 | Quant | Toronto, ON, Canada | 2026-12-08 | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
-| Kepler Communications | FPGA Digital Design Engineer Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-12-08 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) |
 | Proofpoint | Software Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | 2026-12-07 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Winter 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-07 | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) |
-| CIBC | Payments Associate Intern - Master’s Student - Alternate Solutions Group | Summer 2027 | Product | Toronto, ON, Canada | 2026-12-04 | [Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) |
-| Bank of Montreal | Workforce Analyst Co-op Intern | Winter 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-04 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954) |
 | Klick | Associate Data Solutions Consultant Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | Klick | Associate Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
 | NVIDIA | Deep Learning Software Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada, Canada, Remote in Canada | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
