@@ -2,14 +2,18 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-16 08:40 UTC
+Last successful check · 2026-12-16 21:12 UTC
 
-**104 open listings** · Sorted by posting date, newest first.
+**108 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
+| Royal Bank of Canada | Technical Systems Analyst Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
+| Royal Bank of Canada | Data Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187) |
+| Royal Bank of Canada | Data Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) |
 | Royal Bank of Canada | Procurement Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-15 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
