@@ -2,14 +2,15 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-17 13:23 UTC
+Last successful check · 2026-12-17 22:13 UTC
 
-**120 open listings** · Sorted by posting date, newest first.
+**121 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Canada Rocket Company | Avionics Intern - Avionics | Spring 2027 | Hardware | Toronto, ON, Canada | 2026-12-17 | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) |
 | Bank of Montreal | Global Markets Analyst Intern - Quantitative | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) |
 | Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
 | Royal Bank of Canada | Technical Systems Analyst Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
