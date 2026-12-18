@@ -2,7 +2,7 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-17 22:13 UTC
+Last successful check · 2026-12-18 05:34 UTC
 
 **121 open listings** · Sorted by posting date, newest first.
 
@@ -10,8 +10,8 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Royal Bank of Canada | AI & Data Scientist Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-17 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | Canada Rocket Company | Avionics Intern - Avionics | Spring 2027 | Hardware | Toronto, ON, Canada | 2026-12-17 | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) |
-| Bank of Montreal | Global Markets Analyst Intern - Quantitative | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-17 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) |
 | Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
 | Royal Bank of Canada | Technical Systems Analyst Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
 | Royal Bank of Canada | Summer Markets Data Analyst Intern | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) |
