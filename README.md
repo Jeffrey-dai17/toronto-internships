@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-22 23:16 UTC
+Last successful check · 2026-12-23 06:12 UTC
 
-**120 open listings** · Sorted by posting date, newest first.
+**121 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -14,6 +14,7 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | Royal Bank of Canada | Financial Crimes Reporting Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-22 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-22 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Rally Assets | Impact Analyst Intern - Two positions available | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-22 | [Apply](https://rallyassets.bamboohr.com/careers/77/) |
+| Kepler Communications | Embedded Software Engineer Intern | Spring 2027 | Hardware | Toronto, ON, Canada | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) |
 | Royal Bank of Canada | GenAI Engineer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |
