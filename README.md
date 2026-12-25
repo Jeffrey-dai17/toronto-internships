@@ -2,14 +2,21 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-25 06:22 UTC
+Last successful check · 2026-12-25 18:48 UTC
 
-**121 open listings** · Sorted by posting date, newest first.
+**128 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| IBM | Microsoft Agentic AI Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
+| IBM | Digital Product and Delivery Consultant Intern | Summer 2027 | Product | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) |
+| IBM | Data Services Developer Intern | Spring 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) |
+| IBM | Data Services Consultant Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
+| IBM | Customer Experience Developer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
+| IBM | Application Modernization Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
+| IBM | AI & Automation Data Scientist Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) |
 | Thomson Reuters | Research Engineer Intern | Spring 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-23 | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Summer 2027 | Software | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-23 | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
