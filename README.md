@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-25 18:48 UTC
+Last successful check · 2026-12-26 06:09 UTC
 
-**128 open listings** · Sorted by posting date, newest first.
+**135 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -17,6 +17,13 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | IBM | Customer Experience Developer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
 | IBM | Application Modernization Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
 | IBM | AI & Automation Data Scientist Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) |
+| Deloitte | Tech & Transformation Co-op/Intern - Engineering | Winter 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) |
+| Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
+| Deloitte | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) |
+| Deloitte | Analyst Intern - Financial Engineering & Modeling | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) |
+| Deloitte | Analyst Intern - Analytic Insights | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) |
+| Autodesk | Software Developer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443153772173) |
+| Autodesk | Product Management Intern - Manufacturing | Winter 2027 | Product | Toronto, ON, Canada | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154162149) |
 | Thomson Reuters | Research Engineer Intern | Spring 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-23 | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Summer 2027 | Software | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-23 | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
