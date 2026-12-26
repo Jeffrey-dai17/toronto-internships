@@ -2,14 +2,15 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-26 06:09 UTC
+Last successful check · 2026-12-26 13:24 UTC
 
-**135 open listings** · Sorted by posting date, newest first.
+**136 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Aecon Group | GIS Analyst Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-26 | [Apply](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) |
 | IBM | Microsoft Agentic AI Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
 | IBM | Digital Product and Delivery Consultant Intern | Summer 2027 | Product | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) |
 | IBM | Data Services Developer Intern | Spring 2027 | Software | Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) |
