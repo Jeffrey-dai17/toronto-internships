@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-27 05:57 UTC
+Last successful check · 2026-12-27 13:34 UTC
 
-**136 open listings** · Sorted by posting date, newest first.
+**131 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -111,16 +111,11 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | Bank of Montreal | Junior Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562) |
 | Bank of Montreal | Junior Mainframe Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620) |
 | Bank of Montreal | Data Scientist Intern Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703) |
-| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
-| Bank of Montreal | Data Analyst Intern Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) |
 | Bank of Montreal | Data Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707) |
 | Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621) |
 | Intercept | Solutions Engineer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/49/) |
 | Intercept | Product Co-op | Summer 2027 | Product | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
 | Intercept | Analytics & Intelligence Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/50/) |
-| Bank of Montreal | Product Associate Co-op Intern | Summer 2027 | Product | Toronto, ON, Canada | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) |
-| Bank of Montreal | Business Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) |
-| Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) |
 | Georgian Partners Growth | Physical AI and Robotics Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true) |
 | Qualcomm | Firmware Engineering Intern | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-11-09 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) |
 | Qualcomm | Digital Design Engineer Intern - Interim Engineering Intern - Systems | Summer 2027 | Hardware | Toronto, ON, Canada | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722005254) |
