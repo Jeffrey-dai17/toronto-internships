@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-27 22:25 UTC
+Last successful check · 2026-12-28 06:53 UTC
 
-**131 open listings** · Sorted by posting date, newest first.
+**126 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -106,13 +106,8 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | KPMG | AI Builder Intern/Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597) |
 | Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568) |
-| Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602) |
 | Bank of Montreal | Junior Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) |
-| Bank of Montreal | Junior Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562) |
-| Bank of Montreal | Junior Mainframe Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620) |
-| Bank of Montreal | Data Scientist Intern Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703) |
 | Bank of Montreal | Data Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707) |
-| Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621) |
 | Intercept | Solutions Engineer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/49/) |
 | Intercept | Product Co-op | Summer 2027 | Product | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
 | Intercept | Analytics & Intelligence Co-op | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/50/) |
