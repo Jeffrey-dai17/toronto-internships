@@ -2,14 +2,25 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/toronto-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-29 07:21 UTC
+Last successful check · 2026-12-29 20:06 UTC
 
-**151 open listings** · Sorted by posting date, newest first.
+**161 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Toronto as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| OMERS | Software Engineer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) |
+| OMERS | Investment Data Operations Analyst Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) |
+| OMERS | Full-Stack Developer Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) |
+| OMERS | Data Engineering Student Intern - Analytics & AI, 8 Months | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) |
+| OMERS | Data Analyst Intern - Capital Market Finance | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) |
+| Bank of Montreal | Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) |
+| Bank of Montreal | Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months | Summer 2027 | Quant | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1) |
+| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) |
+| Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2) |
+| Bank of Montreal | Data Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1) |
+| Bank of Montreal | Data Analyst Co-op Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2) |
 | MaRS Discovery District | Content Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-28 | [Apply](https://marsdd.bamboohr.com/careers/141/) |
 | Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) |
 | Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) |
@@ -131,7 +142,6 @@ Includes tech internships and co-ops that list Toronto as a work location. Multi
 | NVIDIA | Deep Learning Software Engineer Intern | Summer 2027 | Software | Toronto, ON, Canada, Canada, Remote in Canada | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
 | NVIDIA | Deep Learning Applied Research Intern | Summer 2027 | AI/ML/Data | Toronto, ON, Canada | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) |
 | KPMG | AI Builder Intern/Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
-| Bank of Montreal | Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568) |
 | Bank of Montreal | Junior Software Developer Co-op Intern | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) |
 | Intercept | Solutions Engineer Co-op | Summer 2027 | Software | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/49/) |
 | Intercept | Product Co-op | Summer 2027 | Product | Toronto, ON, Canada | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
